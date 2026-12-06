@@ -60,7 +60,7 @@ A few choices that affect the numbers:
 ## Limitations
 
 - An exceedance day is not a violation. Federal compliance uses 3-year averages ("design values"); this project counts single days above AQI 100.
-- 212 of Texas's 254 counties have no PM2.5 or ozone monitor, so the results say nothing about them.
+- 212 of Texas's 254 counties have no PM2.5 or ozone monitor in EPA's 2025 data, so the results say nothing about them. Federal rules set the minimum number of monitors for each metro area, not for each county, based on the area's population and past pollution levels. In practice, monitors tend to sit in a metro area's most populous counties. In the Austin metro area, for example, all monitors are in Travis County, and Williamson, Hays, Bastrop and Caldwell have none. Low-cost sensors such as PurpleAir aren't included.
 - This compares counties, not people. A county-level pattern doesn't tell you what happens to any individual (the ecological fallacy).
 - The health estimates are for 2023 and the air data is for 2025.
 - CDC PLACES values are modeled from survey data and demographics, not counted cases, and they cover adults only. Children, the group most sensitive to ozone, aren't included.
